@@ -3,8 +3,10 @@
 ## Browser smoke test
 
 - Open the homepage on a narrow viewport and use the menu button.
+- Open About, FAQ, and Privacy on a narrow viewport and confirm each Menu button opens and closes the navigation.
 - Search for `COO001`; confirm it opens the expected coo page.
-- Open each of `COO001` through `COO005`.
+- Open each of `COO001` through `COO006`.
+- Confirm the six records use the three physical-coo image assets: barrel, metal tub, and gift box, with each image assigned twice.
 - Change allocation fields; confirm the remaining value updates and over-allocation is blocked.
 - Submit each demo form; confirm no navigation, network request, or balance mutation occurs.
 - Submit a valid allocation; confirm the breakdown appears and the remaining amount is calculated in integer cents.
@@ -12,6 +14,8 @@
 - Search the herd by name and ID.
 - Open About, FAQ, Privacy, and Admin demo pages.
 - Confirm the external SHARE link opens the official donation page in a new tab.
+- Confirm card and coo-page images select the small or large responsive asset as appropriate, and below-the-fold cards use lazy loading.
+- Confirm homepage statistics match the bundled journey records for visits, towns, and states.
 
 ## Security smoke test
 
