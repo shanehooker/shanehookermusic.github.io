@@ -36,7 +36,12 @@
     const imageWrap = node("div", "coo-hero-art");
     const image = document.createElement("img");
     image.src = coo.image;
-    image.alt = coo.name + " illustration placeholder";
+    if (coo.imageSmall) {
+      image.srcset = coo.imageSmall + " 480w, " + coo.image + " 800w";
+      image.sizes = "min(90vw, 360px)";
+    }
+    image.decoding = "async";
+    image.alt = coo.name + " physical coo photo";
     imageWrap.append(image);
     const copy = node("div", "coo-hero-copy");
     copy.append(node("span", "eyebrow", "Public coo page · " + coo.id), node("h1", null, "You've been Coo'd!"), node("h2", "coo-name", coo.name), node("p", "hero-lede", coo.description), node("span", "status-pill", coo.status));
