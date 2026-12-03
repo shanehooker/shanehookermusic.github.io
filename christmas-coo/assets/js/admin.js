@@ -1,0 +1,3 @@
+"use strict";
+
+document.addEventListener("DOMContentLoaded", function () { const target = document.getElementById("admin-stats"); if (!target || !window.COO_DEMO) return; const stats = window.COO_DEMO.stats; [["Confirmed funding", "$100.00"], ["Available balance", "$70.50"], ["Recorded visits", String(stats.visits)], ["Active coos", String(stats.circulation)]].forEach(function (pair) { const card = document.createElement("div"); card.className = "stat-card"; const value = document.createElement("strong"); value.className = "stat-value"; value.textContent = pair[1]; const label = document.createElement("span"); label.className = "stat-label"; label.textContent = pair[0]; card.append(value, label); target.append(card); }); });

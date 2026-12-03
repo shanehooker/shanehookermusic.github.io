@@ -1,0 +1,8 @@
+# Local preview and editor files
+.vscode/*.code-workspace
+*.local
+*.log
+
+# Generated QR/tag output should stay outside the public repository unless reviewed.
+christmas-coo/generated/
+christmas-coo/private/

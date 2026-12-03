@@ -1,0 +1,23 @@
+# Prototype testing checklist
+
+## Browser smoke test
+
+- Open the homepage on a narrow viewport and use the menu button.
+- Search for `COO001`; confirm it opens the expected coo page.
+- Open each of `COO001` through `COO005`.
+- Change allocation fields; confirm the remaining value updates and over-allocation is blocked.
+- Submit each demo form; confirm no navigation, network request, or balance mutation occurs.
+- Search the herd by name and ID.
+- Open About, FAQ, Privacy, and Admin demo pages.
+- Confirm the external SHARE link opens the official donation page in a new tab.
+
+## Security smoke test
+
+- Try malformed IDs and values such as negative numbers, multiple decimals, and long text.
+- Confirm user-entered values appear as text, not markup.
+- Confirm no secrets or private claim tokens exist in the public source.
+- Confirm the admin page does not claim to provide security.
+
+## Production test plan
+
+Before enabling real transactions, add automated backend tests for integer-cent calculations, partial / full redemption, combined allocations, duplicate submissions, concurrent claims, reservation release, funding confirmation, sponsorship isolation, invalid / expired / replayed claim tokens, transfer authorization, sanitization, and reconciliation.
