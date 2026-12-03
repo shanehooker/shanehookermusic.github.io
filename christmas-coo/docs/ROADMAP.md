@@ -28,6 +28,7 @@ The prototype is static and intentionally local-only in behavior:
 - [x] Allocation calculator for keep / SHARE / next person.
 - [x] Input validation for non-negative, two-decimal demo amounts and balance limits.
 - [x] Mock sponsorship pledge, handoff, and journey-entry previews.
+- [x] Show allocation breakdowns and append mock handoff / visit events to the current page timeline.
 - [x] Herd search and aggregate demo statistics.
 - [ ] Replace mock-only actions with a reviewed backend contract.
 - [ ] Add server-issued claim authorization and secure handoff tokens.

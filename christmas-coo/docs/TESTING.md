@@ -8,6 +8,8 @@
 - Confirm the six records use the three physical-coo image assets: barrel, metal tub, and gift box, with each image assigned twice.
 - Change allocation fields; confirm the remaining value updates and over-allocation is blocked.
 - Submit each demo form; confirm no navigation, network request, or balance mutation occurs.
+- Submit a valid allocation; confirm the breakdown appears and the remaining amount is calculated in integer cents.
+- Add a handoff and a visit; confirm both appear in the current page's timeline with a clear demo-only message.
 - Search the herd by name and ID.
 - Open About, FAQ, Privacy, and Admin demo pages.
 - Confirm the external SHARE link opens the official donation page in a new tab.
