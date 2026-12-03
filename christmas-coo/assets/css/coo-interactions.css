@@ -1,0 +1,6 @@
+.demo-banner{background:#f7efe3;border:1px solid #e4c68c;color:var(--forest-2);font-size:.82rem;padding:10px 14px;margin:0 0 30px;border-radius:5px}
+.allocation-breakdown{display:grid;gap:6px;background:#e9f1e7;padding:12px 15px;grid-column:1/-1}
+.breakdown-row{display:flex;justify-content:space-between;color:var(--forest-2);font-size:.9rem}
+.breakdown-row strong{font-weight:800}
+.timeline-item-new{animation:timeline-in .45s ease-out}
+@keyframes timeline-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
