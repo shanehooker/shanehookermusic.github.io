@@ -4,7 +4,8 @@
 
 - Open the homepage on a narrow viewport and use the menu button.
 - Search for `COO001`; confirm it opens the expected coo page.
-- Open each of `COO001` through `COO005`.
+- Open each of `COO001` through `COO006`.
+- Confirm the six records use the three physical-coo image assets: barrel, metal tub, and gift box, with each image assigned twice.
 - Change allocation fields; confirm the remaining value updates and over-allocation is blocked.
 - Submit each demo form; confirm no navigation, network request, or balance mutation occurs.
 - Search the herd by name and ID.

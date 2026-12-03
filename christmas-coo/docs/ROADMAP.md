@@ -6,7 +6,7 @@ This repository started as a clean personal GitHub Pages repository with only a 
 
 The prototype is static and intentionally local-only in behavior:
 
-- Five demo coos are bundled in `assets/js/demo-data.js`.
+- Six demo coos are bundled in `assets/js/demo-data.js`, using three physical-coo image crops repeated across the two purchased sets.
 - All money is represented as integer cents in the demo data.
 - Allocation, sponsorship, handoff, and journey forms validate in the browser and show a demo result only.
 - No form submits to a server, changes a balance, sends email, sends Venmo, or creates a charity donation.
@@ -18,7 +18,7 @@ The prototype is static and intentionally local-only in behavior:
 - [x] Create the project directory and static page structure.
 - [x] Add responsive landing, herd, individual coo, about, FAQ, privacy, and admin preview pages.
 - [x] Add replaceable local Highland cow artwork and a Christmas-to-year-round visual system.
-- [x] Add five demo coos with varied balances and journey histories.
+- [x] Add six demo coos with varied balances, journey histories, and assigned physical-coo images.
 - [x] Document assumptions, security boundaries, and local preview instructions.
 
 ## Phase 2 — Interactive recipient experience (prototype portion complete)

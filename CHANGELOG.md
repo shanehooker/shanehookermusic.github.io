@@ -6,3 +6,9 @@
 - Added five clearly labeled demo coos, mock herd statistics, public coo pages, allocation preview, sponsorship pledge preview, handoff preview, journey preview, and responsive navigation.
 - Added local Highland cow placeholder artwork, project documentation, and a disabled administrator preview.
 - No backend, real payments, notifications, production credentials, or external account access were added.
+
+## 2026-12-03 - Physical coo set
+
+- Added three cropped physical-coo image assets from the supplied photo.
+- Expanded the mock herd to six coos and added `COO006`, named `2Coo-4Skool`.
+- Assigned the three physical-coo images across both sets of three.
