@@ -6,6 +6,9 @@
   const validStatuses = new Set(["roaming the pasture", "no longer grazing"]);
   const script = document.querySelector("script[src$=\"coo-data.js\"]");
   const metadataUrl = script && script.dataset.metadataUrl ? script.dataset.metadataUrl : "data/coos.json";
+  window.COO_DATA_ERROR_MESSAGE = window.location.protocol === "file:"
+    ? "Coo data needs an HTTP preview server. Run `python -m http.server 8000` from the repository root, then open http://127.0.0.1:8000/christmas-coo/."
+    : "Coo data is temporarily unavailable. Check that the metadata file is reachable and try again.";
 
   const isNonNegativeInteger = (value) => Number.isInteger(value) && value >= 0;
 

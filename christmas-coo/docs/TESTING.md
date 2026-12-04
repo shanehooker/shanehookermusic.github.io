@@ -1,5 +1,9 @@
 # Prototype testing checklist
 
+## Local preview requirement
+
+The metadata loader uses `fetch()` for `data/coos.json`. Do not open the HTML files directly with `file://`; start `python -m http.server 8000` from the repository root and use `http://127.0.0.1:8000/christmas-coo/` instead.
+
 ## Browser smoke test
 
 - Open the homepage on a narrow viewport and use the menu button.

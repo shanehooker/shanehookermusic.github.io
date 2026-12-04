@@ -71,7 +71,7 @@
     const ready = window.COO_DATA_READY || Promise.resolve();
     ready.then(initData, function () {
       render([]);
-      document.getElementById("herd-empty").textContent = "Coo data is temporarily unavailable.";
+      document.getElementById("herd-empty").textContent = window.COO_DATA_ERROR_MESSAGE || "Coo data is temporarily unavailable.";
     });
   });
 }());

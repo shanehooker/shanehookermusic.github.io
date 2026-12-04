@@ -88,7 +88,7 @@
     const ready = window.COO_DATA_READY || Promise.resolve();
     ready.then(initData, function () {
       const stats = byId("herd-stats");
-      if (stats) stats.append(el("p", "form-message error", "Coo data is temporarily unavailable."));
+      if (stats) stats.append(el("p", "form-message error", window.COO_DATA_ERROR_MESSAGE || "Coo data is temporarily unavailable."));
     });
   });
 }());

@@ -186,7 +186,7 @@
       buildPage(coo);
     };
     const showDataError = function () {
-      page.replaceChildren(node("h1", null, "Coo data is temporarily unavailable."), node("p", "hero-lede", "Please try again shortly."));
+      page.replaceChildren(node("h1", null, "Coo data is temporarily unavailable."), node("p", "hero-lede", window.COO_DATA_ERROR_MESSAGE || "Please try again shortly."));
     };
 
     initMenu();

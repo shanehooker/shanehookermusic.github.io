@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
   ready.then(render, function () {
     const message = document.createElement("p");
     message.className = "form-message error";
-    message.textContent = "Coo data is temporarily unavailable.";
+    message.textContent = window.COO_DATA_ERROR_MESSAGE || "Coo data is temporarily unavailable.";
     target.append(message);
   });
 });
