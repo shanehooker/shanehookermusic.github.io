@@ -14,14 +14,18 @@ browser
   ├── christmas-coo/privacy.html     prototype privacy notice
   └── christmas-coo/admin/index.html disabled admin preview
 
+data/coos.json                       versioned coo identity and lifecycle metadata
 assets/js/config.js                  public, non-secret configuration
-assets/js/demo-data.js               mock records only
+assets/js/demo-data.js               mock dynamic balances and journeys only
+assets/js/coo-data.js                metadata loader, validation, and demo-state merge
 assets/js/site.js                    landing page rendering and search
 assets/js/coo.js                     coo rendering and local-only form previews
 assets/js/herd.js                    herd filtering
 ```
 
 The browser builds user-visible content with `textContent` and DOM construction. No untrusted value is inserted as HTML, no secrets are stored in browser storage, and no state-changing request is sent.
+
+`data/coos.json` is the source of truth for stable public identity fields such as ID, name, description, image, lifecycle status, release date, original gift, and release city. `assets/js/demo-data.js` contains only mock dynamic values for the prototype. `assets/js/coo-data.js` validates the metadata, merges it with the dynamic demo records, and exposes the same read-only `window.COO_DEMO` shape used by the page renderers. A future Google Apps Script integration should replace the dynamic demo source without moving identity metadata or financial authority into the browser.
 
 ## Planned production architecture
 

@@ -44,7 +44,8 @@
     image.alt = coo.name + " physical coo photo";
     imageWrap.append(image);
     const copy = node("div", "coo-hero-copy");
-    copy.append(node("span", "eyebrow", "Public coo page · " + coo.id), node("h1", null, "You've been Coo'd!"), node("h2", "coo-name", coo.name), node("p", "hero-lede", coo.description), node("span", "status-pill", coo.status));
+    const lifecycle = "Released " + formatDate(coo.releaseDate) + " in " + coo.releaseCity + (coo.deactivationDate ? " · Deactivated " + formatDate(coo.deactivationDate) : "");
+    copy.append(node("span", "eyebrow", "Public coo page · " + coo.id), node("h1", null, "You've been Coo'd!"), node("h2", "coo-name", coo.name), node("p", "hero-lede", coo.description), node("p", "coo-meta", lifecycle), node("span", "status-pill", coo.status));
     hero.append(imageWrap, copy);
     page.append(hero);
 
@@ -166,13 +167,30 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    const params = new URLSearchParams(window.location.search);
-    const rawId = (params.get("id") || "").toUpperCase();
     const page = document.getElementById("coo-page");
-    if (!/^[A-Z0-9-]{3,12}$/.test(rawId)) { page.replaceChildren(node("h1", null, "That coo tag is missing its ID."), node("p", "hero-lede", "Try opening a public coo link from the herd page.")); return; }
-    const coo = window.COO_DEMO.getCoo(rawId);
-    if (!coo) { page.replaceChildren(node("h1", null, "We couldn't find that coo."), node("p", "hero-lede", "Check the ID on the tag and try again.")); return; }
-    buildPage(coo);
-    document.querySelectorAll(".menu-toggle").forEach(function (menuButton) { menuButton.addEventListener("click", function () { const expanded = menuButton.getAttribute("aria-expanded") === "true"; menuButton.setAttribute("aria-expanded", String(!expanded)); document.getElementById(menuButton.getAttribute("aria-controls")).classList.toggle("is-open", !expanded); }); });
+    const initMenu = function () {
+      document.querySelectorAll(".menu-toggle").forEach(function (menuButton) {
+        menuButton.addEventListener("click", function () {
+          const expanded = menuButton.getAttribute("aria-expanded") === "true";
+          menuButton.setAttribute("aria-expanded", String(!expanded));
+          document.getElementById(menuButton.getAttribute("aria-controls")).classList.toggle("is-open", !expanded);
+        });
+      });
+    };
+    const initData = function () {
+      const params = new URLSearchParams(window.location.search);
+      const rawId = (params.get("id") || "").toUpperCase();
+      if (!/^[A-Z0-9-]{3,12}$/.test(rawId)) { page.replaceChildren(node("h1", null, "That coo tag is missing its ID."), node("p", "hero-lede", "Try opening a public coo link from the herd page.")); return; }
+      const coo = window.COO_DEMO.getCoo(rawId);
+      if (!coo) { page.replaceChildren(node("h1", null, "We couldn't find that coo."), node("p", "hero-lede", "Check the ID on the tag and try again.")); return; }
+      buildPage(coo);
+    };
+    const showDataError = function () {
+      page.replaceChildren(node("h1", null, "Coo data is temporarily unavailable."), node("p", "hero-lede", "Please try again shortly."));
+    };
+
+    initMenu();
+    const ready = window.COO_DATA_READY || Promise.resolve();
+    ready.then(initData, showDataError);
   });
 }());
