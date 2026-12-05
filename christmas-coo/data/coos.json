@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "coos": [
+    {
+      "id": "COO001",
+      "name": "Hamish the Highlander",
+      "description": "A steady, soft-hearted coo who believes every adventure starts with a warm hello.",
+      "image": "assets/images/coo-wooden-barrel.png",
+      "imageSmall": "assets/images/coo-wooden-barrel-small.png",
+      "status": "roaming the pasture",
+      "releaseDate": "2026-12-05",
+      "deactivationDate": null,
+      "originalGiftCents": 2500,
+      "releaseCity": "Milford, NH"
+    },
+    {
+      "id": "COO002",
+      "name": "Angus McJingles",
+      "description": "A jingle-bell optimist with a talent for finding the sunny side of winter.",
+      "image": "assets/images/coo-metal-tub.png",
+      "imageSmall": "assets/images/coo-metal-tub-small.png",
+      "status": "roaming the pasture",
+      "releaseDate": "2026-12-05",
+      "deactivationDate": null,
+      "originalGiftCents": 2000,
+      "releaseCity": "Milford, NH"
+    },
+    {
+      "id": "COO003",
+      "name": "Moo-dolph",
+      "description": "A red-nosed route finder proving that a coo can keep traveling after the gift is gone.",
+      "image": "assets/images/coo-gift-box.png",
+      "imageSmall": "assets/images/coo-gift-box-small.png",
+      "status": "roaming the pasture",
+      "releaseDate": "2026-12-06",
+      "deactivationDate": null,
+      "originalGiftCents": 1500,
+      "releaseCity": "Milford, NH"
+    },
+    {
+      "id": "COO004",
+      "name": "Sir Loin",
+      "description": "A politely distinguished coo with excellent manners and a very shaggy fringe.",
+      "image": "assets/images/coo-wooden-barrel.png",
+      "imageSmall": "assets/images/coo-wooden-barrel-small.png",
+      "status": "roaming the pasture",
+      "releaseDate": "2026-12-07",
+      "deactivationDate": null,
+      "originalGiftCents": 3000,
+      "releaseCity": "Milford, NH"
+    },
+    {
+      "id": "COO005",
+      "name": "MooDonna",
+      "description": "A tiny diva with a huge heart and a future sponsorship pledge that is not yet available.",
+      "image": "assets/images/coo-metal-tub.png",
+      "imageSmall": "assets/images/coo-metal-tub-small.png",
+      "status": "roaming the pasture",
+      "releaseDate": "2026-12-08",
+      "deactivationDate": null,
+      "originalGiftCents": 1000,
+      "releaseCity": "Milford, NH"
+    },
+    {
+      "id": "COO006",
+      "name": "2Coo-4Skool",
+      "description": "A gift-box coo with a bright future and a little extra school-spirit sparkle.",
+      "image": "assets/images/coo-gift-box.png",
+      "imageSmall": "assets/images/coo-gift-box-small.png",
+      "status": "roaming the pasture",
+      "releaseDate": "2026-12-09",
+      "deactivationDate": null,
+      "originalGiftCents": 1200,
+      "releaseCity": "Milford, NH"
+    }
+  ]
+}
